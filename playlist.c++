@@ -57,7 +57,7 @@ int main() {
         cout << "4. Exit\n";
         cout << "Enter your choice: ";
         cin >> choice;
-        cin.ignore(); // to handle newline after integer input
+        cin.ignore(); 
 
         switch (choice) {
             case 1:
